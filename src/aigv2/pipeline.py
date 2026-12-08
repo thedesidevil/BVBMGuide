@@ -687,6 +687,8 @@ def _start(store: RunStore, intake_path: Path | None, paths: list[Path], deps: D
         store.save_bytes(f"inputs/{p.name}", p.read_bytes())
     log.info("[%s] start: reading intake (%s) and %d attachment(s)", store.run_id, "yes" if intake_path else "none", len(paths))
     intake = parse_template(intake_path) if intake_path else IntakeFields()
+    if intake.errors:
+        raise ValueError("Fix the intake template and start again: " + " ".join(intake.errors))
     attachments = read_attachments(paths)
     log.info("[%s] start: read %d attachment(s); extracting trip with the model", store.run_id, len(attachments))
     cancel.check()

@@ -32,7 +32,7 @@ from src.aigv2.planning.late_night import AIRPORT_PICKUP, driver_time, is_late_n
 from src.aigv2.planning.important_places import ImportantPlaces, important_places
 from src.aigv2.planning.meals import Exclusion, MealPick, PlanStats, plan_meals
 from src.aigv2.google.places import _overlap
-from src.aigv2.planning.slots import (DayResult, DEFAULT_STOP_MIN, after_journey, parse_time, region_day_city, resolve_day_city, schedule_day,
+from src.aigv2.planning.slots import (DayResult, DEFAULT_STOP_MIN, _norm_city, after_journey, parse_time, region_day_city, resolve_day_city, schedule_day,
                                       fit_before_return, space_after_lunch)
 from src.aigv2.planning.travel import Leg, boat_leg, compute_legs
 from src.aigv2.preflight import apply_answers, run_checklist, unanswered
@@ -553,6 +553,7 @@ def _item_windows(trip: TripPlan, d: date, items) -> dict[str, tuple[time, time]
     """Voucher time windows (start and end both stated) for the day's sightseeing items: a tour booking that names
     several stops covers each of them. Boat/airport bookings are handled by their own logic."""
     out: dict[str, tuple[time, time]] = {}
+    matched: dict[int, list] = {}
     for b in trip.bookings:
         s, e = parse_time(b.time), parse_time(b.end_time)
         if b.day != d or not b.timed or s is None or e is None or e <= s:
@@ -562,6 +563,15 @@ def _item_windows(trip: TripPlan, d: date, items) -> dict[str, tuple[time, time]
         for it in items:
             if it.kind in ("attraction", "activity") and it.name not in out and (
                     (it.booking_ref and b.name == it.booking_ref) or _names_match(it.name, b.name)):
+                out[it.name] = (s, e)
+                matched.setdefault(id(b), []).append(it)
+        # a tour booking names only some of its stops: the day's other untimed sightseeing in the same city rides
+        # the same window, so the stops are packed into the tour and not stacked from the slot start past midnight
+        cities = {_norm_city(m.city) for m in matched.get(id(b), []) if m.city}
+        for it in items:
+            if it.kind in ("attraction", "activity") and it.name not in out and cities and _norm_city(it.city) in cities \
+                    and not (parse_time(it.time) or parse_time(it.pickup_time)) and not it.option_group \
+                    and not any(_names_match(it.name, o.name) for o in trip.bookings if o.day == d):
                 out[it.name] = (s, e)
     return out
 

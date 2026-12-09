@@ -1218,3 +1218,19 @@ def test_default_deps_wires_overrides_in_library(tmp_path, monkeypatch):
     monkeypatch.setattr("dotenv.load_dotenv", lambda *a, **k: None)
     d = pipeline.default_deps()
     assert d.places.overrides.path == tmp_path / "lib" / "_place_overrides.json"
+
+
+def test_item_windows_cover_unmatched_stops_of_a_named_tour():
+    from datetime import time as _t
+    from src.aigv2.models import Booking
+    stops = ["Cam Thanh Coconut Jungle", "Hoi An Ancient Town", "Japanese Bridge", "Handicraft shops and galleries"]
+    items = [PlannedItem(name=n, kind="attraction", city="Hoi An") for n in stops] + [
+        PlannedItem(name="Free morning", kind="free_time", city="Da Nang"),
+        PlannedItem(name="Dinner show", kind="activity", city="Hoi An", time="21:00")]
+    b = Booking(name="Cam Thanh Coconut Jungle - Hoi An Ancient Town - Boat Tour (Private Tour)", day=date(2026, 12, 29),
+                time="13:00", end_time="20:30", timed=True, source="v.docx")
+    trip = TripPlan.model_validate(json.loads((Path(__file__).parent / "fixtures" / "bali" / "trip_plan.json").read_text()))
+    trip.bookings = [b]
+    w = pipeline._item_windows(trip, date(2026, 12, 29), items)
+    assert {n: w[n] for n in stops} == {n: (_t(13, 0), _t(20, 30)) for n in stops}
+    assert "Free morning" not in w and "Dinner show" not in w

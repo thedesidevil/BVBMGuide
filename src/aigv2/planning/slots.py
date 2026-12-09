@@ -88,7 +88,10 @@ def _t(s: str) -> time:
 
 
 def _plus(t: time, minutes: int) -> time:
-    return (datetime.combine(date.min, t) + timedelta(minutes=minutes)).time()
+    """`t` shifted by `minutes`, held within the same day: a shift past midnight stops at 00:00 / 23:59 and never
+    wraps (24:30 must not become 00:30) or raises."""
+    total = max(0, min(_minutes(t) + minutes, 23 * 60 + 59))
+    return time(total // 60, total % 60)
 
 
 def _minutes(t: time) -> int:
@@ -236,7 +239,8 @@ def space_after_lunch(res: "DayResult", settings: Settings, travel: Optional[dic
         if movable:
             mins = travel.get(it.name)
             need = floor + (mins if mins is not None else _UNKNOWN_TRAVEL_MIN)
-            if _minutes(s.start) < need < 24 * 60:
+            # a stop inside a voucher window stays inside it: the tour ends at the window end, whatever the drives add up to
+            if _minutes(s.start) < need < 24 * 60 and not (w and need >= _minutes(w[1])):
                 new = time(need // 60, need % 60)
                 res.scheduled[i] = ScheduledItem(item=it, slot=_slot_for(new, settings), start=new)
                 changed = True

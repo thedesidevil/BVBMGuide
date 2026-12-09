@@ -740,3 +740,16 @@ def test_long_road_after_the_airport_pushes_lunch_after_the_drive():
     assert lunch_long is None or lunch_long.start >= time(15, 40)   # not before the clients reach the hotel
     dinner = meal(long_, "dinner")
     assert dinner is not None and dinner.start >= time(19, 0)
+
+
+def test_plus_never_wraps_or_raises_at_midnight():
+    from src.aigv2.planning.slots import _plus
+    assert _plus(time(0, 30), -45) == time(0, 0)
+    assert _plus(time(23, 0), 90) == time(23, 59)
+    assert _plus(time(7, 0), -60) == time(6, 0)
+
+
+def test_late_stack_does_not_wrap_past_midnight_into_a_breakfast_crash():
+    items = [item(f"Stop {i}", slot_hint="afternoon") for i in range(9)]
+    res = schedule_day(day(items), [stay()], None, None, {}, S, "X", False)
+    assert all(s.start >= time(9, 0) for s in res.scheduled)

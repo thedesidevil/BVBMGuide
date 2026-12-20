@@ -1,5 +1,6 @@
 """Batch A day-content fixes (Bali, Dilna): library lookup, good-to-know, package lunch, repeats, times, generic names."""
 import json
+import re
 from datetime import date, datetime, time
 from pathlib import Path
 from types import SimpleNamespace
@@ -221,19 +222,34 @@ def test_repeats_fill_only_the_shortfall(tmp_path):
     assert second[0] == "D" and len(second) == 3  # the one fresh place first, then two repeats
 
 
-def test_dinner_cap_relaxed_by_five_minutes_when_too_few_candidates(tmp_path):
+def test_dinner_cap_is_hard_and_never_stretched(tmp_path):
     rs = [rest("A"), rest("B"), rest("C")]
     lib = make_lib(tmp_path, {"Istanbul": rs})
     pl = {r["name"]: mplace(r["name"], i + 1) for i, r in enumerate(rs)}
-    mins = {"A": {"WALK": 50, "DRIVE": 10}, "B": {"WALK": 50, "DRIVE": 12}, "C": {"WALK": 50, "DRIVE": 24}}
+    mins = {"A": {"WALK": 50, "DRIVE": 10}, "B": {"WALK": 50, "DRIVE": 12}, "C": {"WALK": 50, "DRIVE": 15}}
     slot = MealSlot(meal="dinner", start=time(19, 30), anchors=[("Hotel", (41.0, 29.0), 3)])
     picks, excl, _ = plan_meals([(1, D, "Istanbul", [slot])], lib, FakePlaces(pl), FakeRoutes(pl, mins), Diet(),
                                 ["taxi"], FakeLLM([]), MS, trip_scope="international")
-    assert {c.lib["name"] for c in picks[0].restaurants} == {"A", "B", "C"}  # C at 24 min is within 20 + 5
-    mins["C"]["DRIVE"] = 26
+    assert {c.lib["name"] for c in picks[0].restaurants} == {"A", "B", "C"}  # C sits exactly on the 15 min cap
+    mins["C"]["DRIVE"] = 16
     picks, excl, _ = plan_meals([(1, D, "Istanbul", [slot])], lib, FakePlaces(pl), FakeRoutes(pl, mins), Diet(),
                                 ["taxi"], FakeLLM([]), MS, trip_scope="international")
-    assert {c.lib["name"] for c in picks[0].restaurants} == {"A", "B"}
+    assert {c.lib["name"] for c in picks[0].restaurants} == {"A", "B"}  # no +5 min relaxation any more
+    assert len(picks[0].markers) == 1  # the gap becomes an ADD_RESTAURANT marker for the team
+
+
+def test_ranker_only_sees_the_nearest_candidates(tmp_path):
+    rs = [rest(n) for n in "ABCDEFG"]
+    lib = make_lib(tmp_path, {"Istanbul": rs})
+    pl = {r["name"]: mplace(r["name"], i + 1) for i, r in enumerate(rs)}
+    mins = {n: {"WALK": 50, "DRIVE": d} for n, d in zip("ABCDEFG", (14, 13, 12, 3, 4, 5, 6))}
+    slot = MealSlot(meal="dinner", start=time(19, 30), anchors=[("Hotel", (41.0, 29.0), 3)])
+    llm = FirstN()
+    plan_meals([(1, D, "Istanbul", [slot])], lib, FakePlaces(pl), FakeRoutes(pl, mins), Diet(),
+               ["taxi"], llm, MS, trip_scope="international")
+    shown = {c["name"] for c in json.loads(re.search(r"Candidates \(JSON\): (.*)\n", llm.prompts[0]).group(1))}
+    # the first batch of six (A-F) is measured; the ranker gets its five nearest, so the 14 min venue is dropped
+    assert shown == {"B", "C", "D", "E", "F"}
 
 
 # ---- restaurant diet: veg-only venues

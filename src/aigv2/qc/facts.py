@@ -234,7 +234,7 @@ def _travel(v, city, anchor, place: Place, places, routes, findings, day_no, whe
     for label, minutes in legs:
         mode = _MODES[label.casefold()]
         got = routes.durations([(a.lat, a.lng)], [(place.lat, place.lng)], mode,
-                               when=when if mode == "TRANSIT" else None).get((0, 0))  # same departure the planner used
+                               when=when if mode in ("TRANSIT", "DRIVE") else None).get((0, 0))  # same departure the planner used
         guide.append(_minutes_text(label, minutes))
         if got is None:
             _add(findings, _unverified(v, day_no, f"{label.lower()} travel time (no Google route)", own))

@@ -79,9 +79,9 @@ def test_public_transport_only_widens_walk_and_transit_caps():
     p = _Planner(None, None, None, Diet(), ["public_transport"], None, s, "international")
     assert p.settings.walk_max_min == 15 and p.settings.lunch_max_min == 25 and p.settings.dinner_max_min == 25
     t = _Planner(None, None, None, Diet(), ["taxi"], None, s, "international")
-    assert t.settings.walk_max_min == 10 and t.settings.lunch_max_min == 15
+    assert t.settings.walk_max_min == 10 and t.settings.lunch_max_min == 12
     both = _Planner(None, None, None, Diet(), ["taxi", "public_transport"], None, s, "international")
-    assert both.settings.lunch_max_min == 15
+    assert both.settings.lunch_max_min == 12
 
 
 def test_train_day_lunch_follows_arrival_and_dinner_in_new_city():

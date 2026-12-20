@@ -16,8 +16,8 @@ class Settings(BaseModel):
     models: dict[str, str]
     fallback_model: str = "gpt-6.1-sol"
     walk_max_min: int = 10
-    lunch_max_min: int = 15
-    dinner_max_min: int = 20
+    lunch_max_min: int = 12  # hard caps (car minutes, traffic-aware); the planner never stretches them
+    dinner_max_min: int = 15
     cache_days: int = 30
     negative_cache_days: int = 7
     inr_round: int = 50

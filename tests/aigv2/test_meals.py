@@ -192,8 +192,8 @@ def test_distance_rules(tmp_path):
     assert [(c.travel_label, c.travel_min) for c in picks[0].restaurants] == [("Walk", 8), ("By car", 12)]
     assert reasons(excl) == {("Car18", "too_far"), ("Far", "too_far")}
     picks, excl = plan([(2, TUE, "Istanbul", [dinner()])], lib, pl, rt)
-    assert names(picks[0]) == ["Walk8", "Car12", "Car18"]
-    assert reasons(excl) == {("Far", "too_far")}
+    assert names(picks[0]) == ["Walk8", "Car12"]  # dinner cap is 15 min and is never stretched
+    assert reasons(excl) == {("Car18", "too_far"), ("Far", "too_far")}
 
 
 def test_walk_only_without_car_modes(tmp_path):
@@ -549,8 +549,8 @@ def test_no_road_route_beyond_5km_still_too_far():
 
 
 def test_normal_drive_unchanged():
-    out = _measure_one(70, 15, None, 1.2 / 111.19)
-    assert out[0].travel_label == "By car" and out[0].travel_min == 15
+    out = _measure_one(70, 12, None, 1.2 / 111.19)
+    assert out[0].travel_label == "By car" and out[0].travel_min == 12
 
 
 def test_no_walk_no_estimate():

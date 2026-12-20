@@ -4,18 +4,15 @@
     {
       "name": "Yala National Park",
       "city": "Yala",
-      "description": "Sri Lanka's most famous national park, with one of the highest leopard densities in the world; also elephants, crocodiles, peacocks and hornbills",
-      "hours": "6:00 AM – 10:00 AM (morning safari slot)",
-      "entry_fee": "Approx. LKR 15,000–20,000 per jeep (park fees + vehicle)",
+      "description": "Protected wildlife area in southeastern Sri Lanka known for leopards and elephants, explored by 4x4 safari jeep.",
       "tips": [
-        "Depart early for the morning safari",
-        "Carry a packed breakfast or light snack",
-        "Binoculars are useful"
+        "Wildlife sightings are not guaranteed.",
+        "Follow park rules and respect wildlife."
       ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     }
   ],
   "hotels": [
@@ -31,7 +28,17 @@
   ],
   "local_dishes": [],
   "phrases": [],
-  "safety_tips": [],
+  "safety_tips": [
+    {
+      "cities": [
+        "Yala"
+      ],
+      "tip": "Follow park rules and avoid disturbing wildlife.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "souvenirs": [],
   "emergency_contacts": [],
   "connectivity_tips": [],
@@ -54,17 +61,35 @@
       "_source_date": "2026-02-14",
       "_source_format": "new",
       "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+    },
+    {
+      "city": "Yala",
+      "from": "Yala",
+      "to": "Mirissa",
+      "stops": [
+        {
+          "name": "Yala National Park",
+          "suggested_stop": "Take a 4x4 wildlife safari."
+        },
+        {
+          "name": "Mirissa"
+        }
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "season_notes": [],
   "source_files": [
     "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
-    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
+    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-    "_source_date": "2026-02-14",
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }

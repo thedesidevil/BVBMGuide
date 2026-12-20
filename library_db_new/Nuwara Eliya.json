@@ -53,42 +53,57 @@
       "cuisine_type": [
         "Indian"
       ],
-      "price_range": "Approx. LKR 1,500–2,500 per person",
-      "hours": "12:00 PM – 3:30 PM",
-      "ambience": "Elegant colonial interiors inside the historic Grand Hotel; warm lighting and old-world charm",
+      "price_range": "LKR 1,500–2,500 per person, approx.",
+      "hours": "12:00 PM – 3:30 PM, 6:30 PM – 10:30 PM",
+      "ambience": "Refined and elegant",
+      "area": "Grand Hotel",
       "highlights": [
-        "Refined vegetarian lunch in a heritage setting"
+        "Located within the heritage Grand Hotel"
+      ],
+      "must_try_dishes": [
+        "Paneer curries",
+        "Dal makhani",
+        "Butter chicken",
+        "Assorted Indian breads"
       ],
       "vegetarian_friendly": true,
       "meal_slots": [
-        "lunch"
+        "dinner"
       ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "notes": "Vegetarian and non-vegetarian Indian meals.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Queenswood Restaurant",
       "city": "Nuwara Eliya",
       "cuisine_type": [
         "Sri Lankan",
+        "Indian",
         "International"
       ],
-      "price_range": "Approx. LKR 1,000–1,500 per person",
-      "hours": "8:30 AM – 10:00 PM",
-      "ambience": "Cozy and welcoming with a mix of local and international dishes",
-      "highlights": [
-        "Simple vegetarian comfort options"
+      "price_range": "LKR 1,000–1,500 per person, approx.",
+      "hours": "12:00 PM – 10:00 PM",
+      "ambience": "Comfortable",
+      "must_try_dishes": [
+        "Indian curries",
+        "Naan",
+        "Pizza",
+        "Pasta"
+      ],
+      "best_for": [
+        "groups"
       ],
       "vegetarian_friendly": true,
       "meal_slots": [
-        "lunch"
+        "dinner"
       ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "The Grand Vegan Garden",
@@ -114,19 +129,46 @@
       "_source_file": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
       "_source_date": "2025-10-15",
       "_source_format": "new"
+    },
+    {
+      "name": "Grand Thai",
+      "city": "Nuwara Eliya",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "price_range": "LKR 5,000–7,000 per person",
+      "hours": "12:00 PM – 3:30 PM, 7:00 PM – 10:30 PM",
+      "ambience": "Formal",
+      "area": "Grand Hotel",
+      "highlights": [
+        "Located within the Grand Hotel"
+      ],
+      "must_try_dishes": [
+        "Thai green curry",
+        "Red curry",
+        "Pad Thai",
+        "Thai-style stir-fried dishes"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "attractions": [
     {
       "name": "Gregory Lake",
       "city": "Nuwara Eliya",
-      "description": "Lake surrounded by hills and colonial-era cottages with a European feel; lakeside walks and paddle boating",
-      "hours": "8:00 AM – 6:00 PM",
-      "entry_fee": "Approx. LKR 200–300 entry; boating extra",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "description": "Lake surrounded by hills and colonial-era cottages, with lakeside walks and paddle boating.",
+      "hours": "7:30 AM – 9:30 PM",
+      "entry_fee": "Approx. LKR 1000 entry; boating extra",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Hakgala Botanical Garden",
@@ -145,13 +187,13 @@
     {
       "name": "Seetha Amman Temple",
       "city": "Nuwara Eliya",
-      "description": "Colorful temple believed to mark where Sita was held captive by Ravana in the Ramayana; has a stream where Sita is said to have bathed",
+      "description": "Colourful temple traditionally associated with Sita's captivity in the Ramayana; a nearby stream is said to be where she bathed.",
       "hours": "8:00 AM – 7:00 PM",
       "entry_fee": "Free",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Bhakta Hanuman Temple",
@@ -184,12 +226,13 @@
     {
       "name": "Gayathri Peedam",
       "city": "Nuwara Eliya",
-      "description": "Peaceful, lesser-known site visited by many spiritual seekers",
-      "hours": "Morning session: 7:00 AM – 12:00 PM, Afternoon/Evening session: 3:30 PM – 8:00 PM",
+      "description": "Peaceful spiritual site visited by spiritual seekers.",
+      "hours": "6:30 AM – 12:30 PM, 4:30 PM – 6:30 PM",
       "entry_fee": "Free",
-      "_source_file": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
-      "_source_date": "2025-10-15",
-      "_source_format": "new"
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
     },
     {
       "name": "Victoria Park",
@@ -230,6 +273,14 @@
       "entry_fee": "Free",
       "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
       "_source_date": "2026-02-14",
+      "_source_format": "new"
+    },
+    {
+      "name": "Working Ceylon tea estate experience",
+      "city": "Nuwara Eliya",
+      "description": "Guided plantation walk, introduction to tea cultivation and harvesting, factory visit and tea tasting.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new"
     }
   ],
@@ -279,18 +330,37 @@
     {
       "item": "Ceylon Tea",
       "city": "Nuwara Eliya",
+      "category": "Tea",
       "where_to_buy": [
-        "Tea estates in Nuwara Eliya",
-        "Tea Museum in Kandy",
-        "Mlesna Tea Centre"
+        "Pedro Tea Estate Factory Shop",
+        "Tea estates"
       ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     }
   ],
-  "emergency_contacts": [],
+  "emergency_contacts": [
+    {
+      "city": "Nuwara Eliya",
+      "service": "AMBBIGA MEDICALS",
+      "number": "+94 522 222 637",
+      "notes": "Coordinates: 6.973517, 80.766993. 7:30 AM – 9:00 PM Mon–Fri · 8:03 AM – 9:00 PM Sat–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "city": "Nuwara Eliya",
+      "service": "City Clinic Nuwara Eliya",
+      "number": "+94707151249",
+      "notes": "Queen Elizabeth Dr, Nuwara Eliya 22200. 8:00 AM – 10:00 PM Mon–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "connectivity_tips": [
     {
       "cities": [
@@ -384,6 +454,19 @@
       "_source_date": "2026-02-14",
       "_source_format": "new",
       "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+    },
+    {
+      "cities": [
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Ella",
+        "Mirissa"
+      ],
+      "tip": "Carry motion-sickness remedies for winding hill roads and boat excursions.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "route_guides": [
@@ -393,31 +476,28 @@
       "to": "Yala",
       "stops": [
         {
-          "name": "Nine Arch Bridge, Ella",
-          "minutes": 150,
-          "suggested_stop": "Photograph the railway bridge and passing trains"
+          "name": "Divurumpola Temple",
+          "minutes": 50,
+          "suggested_stop": "Visit the temple traditionally associated with Sita's fire trial."
         },
         {
           "name": "Ravana Falls",
-          "minutes": 35,
-          "suggested_stop": "Roadside waterfall stop"
+          "minutes": 90,
+          "suggested_stop": "View the roadside waterfall."
         },
         {
-          "name": "Ravana Cave",
-          "minutes": 13,
-          "suggested_stop": "Optional short climb to the legendary cave"
+          "name": "Nine Arch Bridge viewpoint",
+          "minutes": 34,
+          "suggested_stop": "Photograph the viaduct and watch for trains."
         },
         {
-          "name": "Yala",
-          "minutes": 120,
-          "suggested_stop": "Approx. 2 hrs from Ella; lunch in Ella on the way"
+          "name": "Yala"
         }
       ],
-      "total_time": "Approx. 4–5 hours with stops",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "city": "Nuwara Eliya",
@@ -464,18 +544,26 @@
       "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
       "_source_date": "2026-02-14",
       "_source_format": "new"
+    },
+    {
+      "city": "Nuwara Eliya",
+      "tip": "Pack a light sweater or fleece for cooler hill-country evenings.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "source_files": [
     "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
     "Srilanka/SS_All Inclusive Guide_Sri Lanka.docx",
     "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
-    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
+    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-    "_source_date": "2026-02-14",
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }

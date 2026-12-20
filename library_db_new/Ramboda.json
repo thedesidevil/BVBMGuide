@@ -1,26 +1,101 @@
 {
-  "restaurants": [],
+  "restaurants": [
+    {
+      "name": "French Cafe Restaurant",
+      "city": "Ramboda",
+      "cuisine_type": [
+        "Sri Lankan",
+        "Asian"
+      ],
+      "price_range": "LKR 2,000–3,000 per person, approx.",
+      "hours": "8:00 AM – 10:00 PM",
+      "ambience": "Casual",
+      "highlights": [
+        "Convenient lunch stop on the route to Nuwara Eliya"
+      ],
+      "must_try_dishes": [
+        "Sri Lankan rice and curry",
+        "Chicken curry",
+        "Vegetable curries",
+        "Local rice dishes"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Chill Ramboda",
+      "city": "Ramboda",
+      "cuisine_type": [
+        "Sri Lankan"
+      ],
+      "hours": "8:00 AM – 10:00 PM",
+      "ambience": "Relaxed hill-country setting",
+      "must_try_dishes": [
+        "Sri Lankan rice and curry",
+        "Kottu",
+        "Chicken curry",
+        "Vegetable preparations"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "lunch"
+      ],
+      "notes": "Vegetarian and non-vegetarian choices.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Rocky Mount Rest",
+      "city": "Ramboda",
+      "cuisine_type": [
+        "Sri Lankan"
+      ],
+      "hours": "6:15 AM – 8:30 PM",
+      "ambience": "Simple roadside restaurant",
+      "must_try_dishes": [
+        "Rice and curry",
+        "Dhal",
+        "Vegetable curries",
+        "Freshly prepared local dishes"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "attractions": [
     {
       "name": "Ramboda Falls",
       "city": "Ramboda",
-      "description": "One of Sri Lanka's tallest waterfalls, plunging down a forested cliffside amid tea plantations",
-      "hours": "Open daily, daylight hours recommended",
+      "description": "Tall waterfall descending a forested cliffside amid tea plantations.",
+      "hours": "Open 24 hours",
       "entry_fee": "Approx. LKR 500",
-      "recommended_duration": "30–40 minutes",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
-      "_source_date": null,
-      "_source_format": "new"
+      "tips": [
+        "Visit during daylight hours."
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
     },
     {
       "name": "Sri Bhakta Hanuman Temple",
       "city": "Ramboda",
-      "description": "Temple amid tea estates linked to the Ramayana legend, with a giant Hanuman statue against a mountain backdrop",
-      "hours": "7:00 AM – 6:30 PM",
+      "description": "Temple amid tea estates, associated with the Ramayana legend and featuring a giant Hanuman statue against a mountain backdrop.",
+      "hours": "7:00 AM – 2:00 PM, 3:00 PM – 6:30 PM",
       "entry_fee": "Free",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
-      "_source_date": null,
-      "_source_format": "new"
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
     }
   ],
   "hotels": [],
@@ -31,16 +106,31 @@
   "emergency_contacts": [],
   "connectivity_tips": [],
   "transport_options": [],
-  "health_tips": [],
+  "health_tips": [
+    {
+      "cities": [
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Ella",
+        "Mirissa"
+      ],
+      "tip": "Carry motion-sickness remedies for winding hill roads and boat excursions.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "route_guides": [],
   "season_notes": [],
   "source_files": [
-    "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+    "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
-    "_source_date": null,
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }

@@ -15,6 +15,7 @@ log = logging.getLogger(__name__)
 MATRIX_URL = "https://routes.googleapis.com/distanceMatrix/v2:computeRouteMatrix"
 DIRECTIONS_URL = "https://routes.googleapis.com/directions/v2:computeRoutes"
 MATRIX_MASK = "originIndex,destinationIndex,duration,condition"
+_TIMED_MODES = ("TRANSIT", "DRIVE")  # modes whose duration depends on the departure time
 STEPS_MASK = "routes.legs.steps.transitDetails,routes.legs.steps.travelMode"
 
 
@@ -31,7 +32,7 @@ def _elements(resp: requests.Response) -> list[dict]:
 
 
 def departure_time(when: datetime, lng: float, now: datetime) -> str:
-    """Transit timetables only exist for the near future: same weekday and local time, within the next week."""
+    """Timetables and traffic forecasts only exist for the near future: same weekday and local time, within the next week."""
     tz = when.tzinfo or timezone(timedelta(hours=round(lng / 15)))
     base = now.astimezone(tz).date() + timedelta(days=1)
     day = base + timedelta(days=(when.weekday() - base.weekday()) % 7)
@@ -88,8 +89,10 @@ class RoutesClient:
             "destinations": [{"waypoint": _waypoint(d)} for d in sub_d],
             "travelMode": mode,
         }
-        if mode == "TRANSIT" and when is not None and sub_o:
+        if mode in _TIMED_MODES and when is not None and sub_o:
             body["departureTime"] = departure_time(when, sub_o[0][1], self.now())
+            if mode == "DRIVE":  # Google's typical traffic for that weekday and hour, not free-flow time
+                body["routingPreference"] = "TRAFFIC_AWARE"
         for el in _elements(self._post(MATRIX_URL, MATRIX_MASK, body)):
             if el.get("condition", "ROUTE_EXISTS") != "ROUTE_EXISTS" or not el.get("duration"):
                 continue
@@ -105,7 +108,7 @@ class RoutesClient:
 
     @staticmethod
     def _cache_key(o: tuple[float, float], d: tuple[float, float], mode: str, when: Optional[datetime]) -> str:
-        slot = f"{when.weekday()}-{when.hour}" if mode == "TRANSIT" and when is not None else "-"
+        slot = f"{when.weekday()}-{when.hour}" if mode in _TIMED_MODES and when is not None else "-"
         return f"{o[0]:.4f},{o[1]:.4f}|{d[0]:.4f},{d[1]:.4f}|{mode}|{slot}"
 
     def transit_steps(self, origin: tuple[float, float], destination: tuple[float, float],

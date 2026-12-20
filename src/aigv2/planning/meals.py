@@ -21,7 +21,7 @@ _MEAL_MINUTES = 60
 _MAX_USES = 2
 _BATCH = 6
 _SPARE = 2
-_DINNER_RELAX_MIN = 5
+_NEAR_EXTRA = 2  # the ranker sees only the nearest count + this many valid venues
 _ANCHOR_LOOKUPS = 9
 _CITY_CEILING = 60
 _TRANSIT_WALK_MIN = TRANSIT_WALK_MIN
@@ -328,17 +328,6 @@ class _Planner:
         mark = len(self.exclusions)
         valid, shard_of = self._collect(n, day, city, slot, a_name, a_xy, where, need_indian, count)
         fresh = [c for c in valid if self._fresh(c, shard_of)]
-        if len(fresh) < count and slot.meal == "dinner" and not slot.max_min:
-            # too few new restaurants within the dinner cap: allow five more minutes in the car before repeating
-            wider = slot.model_copy(update={"max_min": self.settings.dinner_max_min + _DINNER_RELAX_MIN})
-            mark2 = len(self.exclusions)
-            v2, s2 = self._collect(n, day, city, wider, a_name, a_xy, where, need_indian, count)
-            f2 = [c for c in v2 if self._fresh(c, s2)]
-            if len(f2) > len(fresh):
-                valid, shard_of, fresh = v2, s2, f2
-                del self.exclusions[mark:mark2]
-            else:
-                del self.exclusions[mark2:]
         repeats = [c for c in valid if c not in fresh]
         if len(fresh) >= count:
             valid = fresh
@@ -435,7 +424,7 @@ class _Planner:
             idx = list(range(len(dests))) if only is None else only
             if not idx:
                 return [None] * len(dests)
-            when = datetime.combine(day, slot.start) if mode == "TRANSIT" else None
+            when = datetime.combine(day, slot.start) if mode in ("TRANSIT", "DRIVE") else None
             got = self.routes.durations([a_xy], [dests[j] for j in idx], mode, when=when)
             out_ = [None] * len(dests)
             for k, j in enumerate(idx):
@@ -467,6 +456,7 @@ class _Planner:
 
     def _rank(self, valid: list[ChosenRestaurant], count: int, require_indian: bool, slot: MealSlot,
               anchor: str, day: date) -> list[ChosenRestaurant]:
+        valid = _nearest(valid, count, require_indian)
         by_name = {c.lib["name"]: c for c in valid}
 
         def validate(obj: _Rank) -> list[str]:
@@ -521,6 +511,17 @@ def wrong_meal(best_for, meal: str) -> bool:
 
 def _pid(place: Place, name_key: tuple[str, str]) -> str:
     return place.place_id or f"name:{name_key[0]}:{name_key[1]}"
+
+
+def _nearest(valid: list[ChosenRestaurant], count: int, require_indian: bool) -> list[ChosenRestaurant]:
+    """Only the closest venues go to the ranker, so variety never trades away proximity. A required Indian
+    option stays in when one exists within the cap (it is already inside the cap: every candidate is)."""
+    keep = sorted(valid, key=lambda c: c.travel_min)[: count + _NEAR_EXTRA]
+    if require_indian and not any(is_indian(c.lib) for c in keep):
+        nearest_indian = next((c for c in sorted(valid, key=lambda c: c.travel_min) if is_indian(c.lib)), None)
+        if nearest_indian is not None:
+            keep = keep[:-1] + [nearest_indian]
+    return keep
 
 
 def _fallback(valid: list[ChosenRestaurant], count: int, require_indian: bool) -> list[ChosenRestaurant]:

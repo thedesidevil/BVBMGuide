@@ -389,3 +389,16 @@ def test_public_transport_only_family_never_sees_by_car_approx():
     assert leg_options(l, ["taxi"], 10) == [("By car (approx.)", 17)]
     assert [m.render() for m in leg_markers(l, ["public_transport"], 10)] == ["⚠ VERIFY: public transport time is estimated; check it"]
     assert leg_markers(l, ["taxi"], 10) == []
+
+
+def test_drive_requests_are_traffic_aware_only_when_a_time_is_given():
+    from datetime import datetime, timezone
+    s = FakeSession(FakeResp([{"originIndex": 0, "destinationIndex": 0, "duration": "600s"}]))
+    rc = RoutesClient("K", session=s)
+    rc.now = lambda: datetime(2026, 10, 22, 8, 0, tzinfo=timezone.utc)
+    dinner = datetime(2026, 12, 5, 19, 30)  # Saturday evening, naive local time
+    rc.durations([(13.7, 100.5)], [(13.8, 100.6)], "DRIVE", when=dinner)
+    body = s.posts[0][2]
+    assert body["routingPreference"] == "TRAFFIC_AWARE" and body["departureTime"].startswith("2026-10-24T19:30:00")
+    rc.durations([(13.7, 100.5)], [(13.8, 100.6)], "DRIVE")  # no time: unchanged request, own cache entry
+    assert "routingPreference" not in s.posts[1][2] and "departureTime" not in s.posts[1][2]

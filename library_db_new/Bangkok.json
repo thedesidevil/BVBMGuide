@@ -7,24 +7,27 @@
         "Indian",
         "Nepalese"
       ],
-      "price_range": "฿620 – ฿1,117 per person",
-      "hours": "11:00 AM – 11:00 PM",
-      "ambience": "Cozy, family-run",
+      "hours": "11:30 AM – 11:00 PM",
+      "ambience": "Friendly and welcoming",
       "nearby_landmarks": [
-        "Victory Monument, Bangkok"
+        "Platinum Fashion Mall, Bangkok"
       ],
       "highlights": [
-        "Approachable prices and friendly service"
+        "Approachable prices",
+        "Friendly service"
       ],
       "must_try_dishes": [
         "Momos",
         "Tikka masala",
         "Biryani"
       ],
-      "_source_file": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx",
-      "_source_date": null,
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya(1).docx"
+      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
     },
     {
       "name": "Vietnam Authentic Food",
@@ -57,9 +60,9 @@
       "cuisine_type": [
         "North Indian"
       ],
-      "price_range": "THB 200–350 pp",
-      "highlights": [
-        "Hidden gem North Indian restaurant"
+      "hours": "11:00 AM – 11:00 PM",
+      "nearby_landmarks": [
+        "Platinum Fashion Mall, Bangkok"
       ],
       "must_try_dishes": [
         "Butter paneer",
@@ -67,12 +70,12 @@
         "Mango lassi"
       ],
       "meal_slots": [
-        "dinner"
+        "lunch"
       ],
-      "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-      "_source_date": "2025-12-08",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
+      "_replaced_from": "Thailand/Divya_All Inclusive Guide_Thailand.docx"
     },
     {
       "name": "Indian Spices Restaurant",
@@ -117,24 +120,22 @@
         "Nepalese",
         "Indian"
       ],
-      "price_range": "THB 250–500 pp",
-      "highlights": [
-        "Nepalese and Indian cuisine"
+      "hours": "11:00 AM – 11:30 PM",
+      "nearby_landmarks": [
+        "Platinum Fashion Mall, Bangkok"
       ],
       "must_try_dishes": [
         "Veg thali",
         "Lentil soup",
-        "Cheese naan",
-        "Masala tea"
+        "Cheese naan"
       ],
-      "vegetarian_friendly": "true",
       "meal_slots": [
-        "dinner"
+        "lunch"
       ],
-      "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-      "_source_date": "2025-12-08",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
+      "_replaced_from": "Thailand/Divya_All Inclusive Guide_Thailand.docx"
     },
     {
       "name": "Thip Samai",
@@ -549,19 +550,14 @@
     {
       "name": "Go-Ang Kaomunkai Pratunam",
       "city": "Bangkok",
-      "cuisine_type": [
-        "Thai"
-      ],
       "area": "Pratunam",
-      "highlights": [
-        "Michelin Bib Gourmand"
-      ],
       "must_try_dishes": [
         "Khao Man Gai"
       ],
-      "_source_file": "Thailand/Cloy_Thailand-All inclusive guide(1)(1).docx",
-      "_source_date": null,
-      "_source_format": "new"
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Thailand/Cloy_Thailand-All inclusive guide(1)(1).docx"
     },
     {
       "name": "Som Tam Jay Soi 5",
@@ -632,31 +628,21 @@
     {
       "name": "SookSiam",
       "city": "Bangkok",
-      "cuisine_type": [
-        "Thai"
-      ],
-      "price_range": "THB 150-350 per person",
-      "hours": "10:00 AM – 10:00 PM",
-      "ambience": "Indoor floating market-style food hall with traditional boats, wooden décor and regional Thai music",
       "area": "ICONSIAM",
+      "nearby_landmarks": [
+        "ICONSIAM, Bangkok"
+      ],
       "highlights": [
-        "Represents all 77 provinces of Thailand",
-        "Cultural dining experience"
+        "Food zone inside ICONSIAM"
       ],
       "must_try_dishes": [
-        "Veg pad Thai",
-        "Mango sticky rice",
-        "Thai iced tea"
+        "Mango Sticky Rice",
+        "Pad Thai Jay"
       ],
-      "vegetarian_friendly": "true",
-      "meal_slots": [
-        "dinner"
-      ],
-      "notes": "Several vegetarian-friendly stalls",
-      "_source_file": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx",
-      "_source_date": null,
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Cloy_Thailand-All inclusive guide(2).docx"
+      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
     },
     {
       "name": "Indian Spices Restaurant Bangkok",
@@ -1063,14 +1049,23 @@
       "_source_format": "old"
     },
     {
-      "name": "The Cassette Coffee Bar",
+      "name": "Cassette coffee bar",
       "city": "Bangkok",
       "cuisine_type": [
         "Cafe",
         "Dessert"
       ],
-      "price_range": "฿350–฿650",
-      "ambience": "Wes Anderson-style set with salmon-pink walls, retro accents and playful design",
+      "hours": "10:00 AM – 8:00 PM",
+      "ambience": "Cosy and relaxed",
+      "nearby_landmarks": [
+        "Siam Paragon, Bangkok",
+        "Siam Center, Bangkok"
+      ],
+      "highlights": [
+        "Freshly brewed coffee",
+        "Refreshing beverages",
+        "Café-style treats"
+      ],
       "must_try_dishes": [
         "Chocolate Pillow Cake",
         "Pecan Pie",
@@ -1079,9 +1074,10 @@
       "meal_slots": [
         "lunch"
       ],
-      "_source_file": "Thailand/Arpita Thailand.pdf",
-      "_source_date": null,
-      "_source_format": "old"
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Thailand/Arpita Thailand.pdf"
     },
     {
       "name": "Wallflowers Cafe",
@@ -1383,6 +1379,483 @@
       "_legacy_shard": "Bangkok",
       "_source_format": "old",
       "_source_date": null
+    },
+    {
+      "name": "Chef Man Ratchadamri",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Cantonese",
+        "Chinese"
+      ],
+      "hours": "11 AM–2:30 PM; 6–10 PM",
+      "ambience": "Elegant",
+      "highlights": [
+        "Hong Kong-style cuisine",
+        "Freshly prepared dim sum",
+        "Premium seafood",
+        "Traditional roasted specialities"
+      ],
+      "must_try_dishes": [
+        "Assorted Dim Sum",
+        "Peking Duck",
+        "Crispy Roasted Pork",
+        "Har Gow",
+        "Baked Egg Tarts"
+      ],
+      "best_for": [
+        "family",
+        "friends"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "The Magic Table Bangkok",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "ambience": "Immersive and theatrical",
+      "highlights": [
+        "Five-course dinner",
+        "Interactive magic",
+        "Storytelling",
+        "Visual effects"
+      ],
+      "must_try_dishes": [
+        "Tuna Tartare",
+        "Tom Yum-inspired Seafood",
+        "Miso-Glazed Snow Fish",
+        "Stracciatella with Tomato",
+        "Signature Dessert"
+      ],
+      "best_for": [
+        "family",
+        "couples"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Ginza Sushi Ichi BKK",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Japanese"
+      ],
+      "hours": "10:00 AM – 10:00 PM",
+      "ambience": "Upscale fine dining",
+      "highlights": [
+        "Edomae-style sushi",
+        "Premium omakase",
+        "Seafood sourced from Tokyo markets"
+      ],
+      "must_try_dishes": [
+        "Omakase Nigiri",
+        "Seasonal Sashimi",
+        "Uni Sushi",
+        "Chutoro Nigiri",
+        "Sushi Ichi Signature Omakase Course"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Shoo Loong Kan ICONSIAM",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Chinese",
+        "Sichuan",
+        "Chongqing"
+      ],
+      "hours": "10:00 AM – 12:00 AM",
+      "nearby_landmarks": [
+        "ICONSIAM, Bangkok"
+      ],
+      "highlights": [
+        "Interactive hot pot dining",
+        "Rich broths",
+        "Spicy flavours"
+      ],
+      "must_try_dishes": [
+        "Signature Mala Hot Pot",
+        "Tomato Soup Base",
+        "Sliced Beef",
+        "Pork Belly",
+        "Beef Tripe",
+        "Fresh Vegetables"
+      ],
+      "best_for": [
+        "family",
+        "friends"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Bread steet kitchen and bar iconsiam",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "British",
+        "International"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "ambience": "Stylish riverside setting",
+      "nearby_landmarks": [
+        "ICONSIAM, Bangkok",
+        "Chao Phraya River, Bangkok"
+      ],
+      "highlights": [
+        "Restaurant by Gordon Ramsay",
+        "Chao Phraya River views"
+      ],
+      "must_try_dishes": [
+        "Beef Wellington",
+        "Spicy Tuna Tartare",
+        "Burrata",
+        "Harissa-Roasted Half Chicken",
+        "Sticky Toffee Pudding"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "KJP- Khao Jaan Prod iconsiam",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "nearby_landmarks": [
+        "ICONSIAM, Bangkok"
+      ],
+      "must_try_dishes": [
+        "Green Curry"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Inddee",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "5:30 PM – 11:30 PM",
+      "must_try_dishes": [
+        "Red curry",
+        "Stir-fried vegetables",
+        "Fried rice"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Zuma Bangkok",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11:30 AM–3 PM; 6 PM–2 AM",
+      "must_try_dishes": [
+        "Khao Man Gai"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "notes": "The guide's cuisine, dish and Michelin attribution should be independently confirmed before reuse.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Pal cafe and bistro",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "must_try_dishes": [
+        "Tom Yum Goong"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Nara thai cusine Siam paragon",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "ambience": "Elegant and comfortable",
+      "nearby_landmarks": [
+        "Siam Paragon, Bangkok"
+      ],
+      "highlights": [
+        "Traditional Thai flavours",
+        "Beautifully presented dishes"
+      ],
+      "must_try_dishes": [
+        "Som Tam with Grilled Chicken"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Mozza- Trattoria italiana Siam paragon",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Italian"
+      ],
+      "hours": "10:00 AM – 9:30 PM",
+      "nearby_landmarks": [
+        "Siam Paragon, Bangkok"
+      ],
+      "highlights": [
+        "Freshly prepared pasta",
+        "Wood-fired pizzas",
+        "Premium cheeses"
+      ],
+      "must_try_dishes": [
+        "Veg thali",
+        "Lentil soup",
+        "Cheese naan"
+      ],
+      "meal_slots": [
+        "lunch"
+      ],
+      "notes": "The listed must-try dishes conflict with the Italian restaurant description.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Baannok bangkok",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai",
+        "Korat"
+      ],
+      "hours": "11:00 AM – 10:00 PM",
+      "highlights": [
+        "Northeastern Thai cuisine",
+        "Home-style family recipes"
+      ],
+      "must_try_dishes": [
+        "Pad Mhee Korat with River Prawn",
+        "Korat Sausage Salad",
+        "Kaeng Liang Herbal Soup",
+        "Grilled Pork Neck"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "MoMo cafe",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Indian",
+        "Thai",
+        "International"
+      ],
+      "hours": "6:00 AM – 11:00 PM",
+      "ambience": "Contemporary and relaxed",
+      "highlights": [
+        "All-day dining",
+        "Thai favourites and international cuisine"
+      ],
+      "must_try_dishes": [
+        "Khao Soi Gai",
+        "Massaman Curry",
+        "Mo Burger",
+        "Mango Sticky Rice",
+        "Mahachai Coconut Ice Cream"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Blue Spice",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai",
+        "International"
+      ],
+      "hours": "6:00 AM – 10:00 PM",
+      "ambience": "Comfortable and modern",
+      "highlights": [
+        "Thai and Western dishes"
+      ],
+      "must_try_dishes": [
+        "Thai Curry",
+        "Traditional Thai Rice Soup (Khao Tom)",
+        "Thai Specialties",
+        "Marble Cake"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Restaurant I- Sang",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Korean"
+      ],
+      "hours": "6:00 AM – 11:00 PM",
+      "ambience": "Elegant fine dining",
+      "highlights": [
+        "Creative interpretations of Korean cuisine",
+        "Locally sourced Thai ingredients"
+      ],
+      "must_try_dishes": [
+        "Perilla Oil Kal-Guksu",
+        "Eo-Mandu (Fish Dumplings)",
+        "Korean Fried Crab",
+        "Bansang"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Flavors",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai",
+        "International",
+        "Vegetarian",
+        "Vegan"
+      ],
+      "hours": "6:00 AM – 11:00 PM",
+      "ambience": "Stylish",
+      "highlights": [
+        "All-day dining",
+        "Buffet",
+        "Live cooking stations",
+        "Premium seafood"
+      ],
+      "must_try_dishes": [
+        "Fresh Seafood on Ice",
+        "Sushi & Sashimi",
+        "Thai Green Curry",
+        "Grilled Prawns",
+        "Assorted Desserts"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Tummy yummy",
+      "city": "Bangkok",
+      "cuisine_type": [
+        "Thai"
+      ],
+      "hours": "11 AM–2:30 PM; 5:30–10 PM",
+      "ambience": "Cosy traditional-style house with a peaceful garden",
+      "highlights": [
+        "Classic Thai cuisine"
+      ],
+      "must_try_dishes": [
+        "Gai Hor Bai Toey (Pandan-Wrapped Chicken)",
+        "Tom Kha Soup",
+        "Pomelo Salad",
+        "Pad Thai",
+        "Mango Sticky Rice"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "The Mandarin Oriental Shop",
+      "city": "Bangkok",
+      "highlights": [
+        "Bakery goodies and food souvenirs"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Konnichipan",
+      "city": "Bangkok",
+      "highlights": [
+        "Bakery goodies"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "A Bakery and Thai Food",
+      "city": "Bangkok",
+      "highlights": [
+        "Bakery goodies and Thai food"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "attractions": [
@@ -1466,11 +1939,12 @@
     {
       "name": "Siam Paragon",
       "city": "Bangkok",
-      "description": "One of the most luxurious malls in Bangkok with a wide range of high-end brands",
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "description": "Major shopping and lifestyle destination.",
+      "hours": "10:00 AM – 10:00 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok(1).docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "name": "Central World",
@@ -1520,16 +1994,16 @@
     {
       "name": "Safari World Bangkok",
       "city": "Bangkok",
-      "description": "Open-zoo and marine park. The drive-through Safari Park has tigers, giraffes, zebras, rhinos, deer, ostriches and exotic birds. The Marine Park has a dolphin show, Spy War stunt show, bird show and a giraffe feeding platform.",
-      "hours": "9:00 AM – 5:00 PM",
+      "description": "Wildlife attraction combining a drive-through Safari Park and a Marine Park with animal presentations, exhibits, a stunt show and giraffe feeding.",
+      "hours": "9:00 AM – 4:30 PM",
       "recommended_duration": "4–5 hours",
       "tips": [
-        "Food court inside the park has vegetarian options"
+        "A safari coach can be used to visit the drive-through animal park."
       ],
-      "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-      "_source_date": "2025-12-08",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide_Khyati_Thailand(1).docx"
+      "_replaced_from": "Thailand/Divya_All Inclusive Guide_Thailand.docx"
     },
     {
       "name": "Gems Gallery",
@@ -1569,13 +2043,13 @@
     {
       "name": "SEA LIFE Bangkok Ocean World",
       "city": "Bangkok",
-      "description": "Thailand's largest aquarium with sharks, penguins and colorful corals, located at Siam Paragon",
-      "hours": "10 AM – 8 PM",
+      "description": "Aquarium at Siam Paragon featuring sharks, penguins and corals.",
+      "hours": "10:00 AM – 8:00 PM",
       "entry_fee": "THB 700–1,000 pp",
-      "_source_file": "Thailand/All Inclusive Guide_Khyati_Thailand(1).docx",
-      "_source_date": null,
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide_Khyati_Thailand(1)(1).docx"
+      "_replaced_from": "Thailand/All Inclusive Guide_Khyati_Thailand(1).docx"
     },
     {
       "name": "Soi Rambuttri",
@@ -1589,14 +2063,14 @@
     {
       "name": "Wat Pho",
       "city": "Bangkok",
-      "description": "Temple home to the 46-metre Reclining Buddha with gold-leafed feet inlaid with mother-of-pearl. Birthplace of traditional Thai massage.",
+      "description": "Temple known for its 46-meter Reclining Buddha and its association with traditional Thai massage.",
       "hours": "8:00 AM – 6:30 PM",
       "recommended_duration": "60–75 minutes",
       "dress_code": "Shoulders and knees must be covered",
-      "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-      "_source_date": "2025-12-08",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
+      "_replaced_from": "Thailand/Divya_All Inclusive Guide_Thailand.docx"
     },
     {
       "name": "Chao Phraya River local ferry",
@@ -1619,13 +2093,13 @@
     {
       "name": "ICONSIAM",
       "city": "Bangkok",
-      "description": "Riverside mega mall and cultural hub on the Chao Phraya with luxury retail, indoor floating market, fountain show and Thai artisan markets",
-      "hours": "10:00 AM – 10:00 PM daily (shops, restaurants)",
+      "description": "Riverside mall and cultural hub with luxury retail, an indoor floating market, a fountain show and Thai artisan markets.",
+      "hours": "10:00 AM – 10:00 PM",
       "entry_fee": "Free",
-      "_source_file": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx",
-      "_source_date": null,
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Cloy_Thailand-All inclusive guide(2).docx"
+      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
     },
     {
       "name": "Safari World & Marine Park",
@@ -1974,6 +2448,59 @@
       "_legacy_shard": "Bangkok",
       "_source_format": "old",
       "_source_date": null
+    },
+    {
+      "name": "Platinum Fashion Mall",
+      "city": "Bangkok",
+      "description": "Large indoor shopping center in Ratchathewi with fashion-focused shops selling clothing and accessories in a market-like setting.",
+      "hours": "9:00 AM – 8:00 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "CentralWorld",
+      "city": "Bangkok",
+      "description": "Major shopping complex in Pathum Wan with fashion, lifestyle stores and dining.",
+      "hours": "10:00 AM – 10:00 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Chao Phraya River boat ride to ICONSIAM",
+      "city": "Bangkok",
+      "description": "Riverside sightseeing by boat, arriving at ICONSIAM Pier 1 near the mall's riverside entrance.",
+      "hours": "9:00 AM – 7:15 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Lang Suan",
+      "city": "Bangkok",
+      "description": "Area for exploring cafes and restaurants.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Siam Center",
+      "city": "Bangkok",
+      "description": "Shopping mall known for fashion-forward retail and contemporary design.",
+      "hours": "10:00 AM – 10:00 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "MBK Center",
+      "city": "Bangkok",
+      "description": "Multi-level mall selling clothing, accessories, electronics, souvenirs and everyday goods.",
+      "hours": "10:00 AM – 10:00 PM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "hotels": [
@@ -2077,12 +2604,12 @@
     {
       "name": "Mango Sticky Rice with Coconut Cream (Khao Neow Mamuang)",
       "city": "Bangkok",
-      "description": "Classic dessert of ripe mango with sticky rice cooked in coconut milk, drizzled with sweet coconut cream",
-      "vegetarian": "true",
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "description": "Ripe mango with sticky rice cooked in coconut milk and sweet coconut cream.",
+      "where_to_try": "SookSiam, inside ICONSIAM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya(1).docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "name": "Roti Gluay (Fried Banana Pancakes)",
@@ -2145,11 +2672,11 @@
       "name": "Khao Man Gai",
       "city": "Bangkok",
       "description": "Thai-style Hainanese chicken rice with spicy ginger sauce.",
-      "where_to_try": "Go-Ang Kaomunkai Pratunam, Bangkok (Michelin Bib Gourmand)",
-      "_source_file": "Thailand/Cloy_Thailand-All inclusive guide(2).docx",
-      "_source_date": null,
+      "where_to_try": "Go-Ang Kaomunkai Pratunam",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Cloy_Thailand-All inclusive guide(1)(1).docx"
+      "_replaced_from": "Thailand/Cloy_Thailand-All inclusive guide(2).docx"
     },
     {
       "name": "Pla Pao",
@@ -2175,11 +2702,12 @@
       "name": "Pad Thai Jay",
       "city": "Bangkok",
       "description": "Stir-fried rice noodles with tofu, peanuts, bean sprouts and tamarind sauce.",
-      "vegetarian": "true",
-      "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-      "_source_date": "2025-12-08",
+      "vegetarian": true,
+      "where_to_try": "SookSiam, inside ICONSIAM",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/Kiran_Bangkok-All inclusive guide(1).docx"
+      "_replaced_from": "Thailand/Divya_All Inclusive Guide_Thailand.docx"
     },
     {
       "name": "Green Curry with Tofu (Gaeng Keow Wan Jay)",
@@ -2920,6 +3448,15 @@
       "_legacy_shard": "Bangkok",
       "_source_format": "old",
       "_source_date": "2026-03-01"
+    },
+    {
+      "cities": [
+        "Bangkok"
+      ],
+      "tip": "Watch for pickpockets at BTS and MRT stations.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "souvenirs": [
@@ -3036,28 +3573,34 @@
       "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
     },
     {
-      "item": "Spa Products",
+      "item": "Spa products",
       "city": "Bangkok",
-      "category": "Beauty and Health",
+      "category": "Beauty and health",
       "where_to_buy": [
-        "Bath and Bloom at Central World, Rama I Road"
+        "Bath and Bloom at CentralWorld, Rama I Road",
+        "Chatuchak Weekend Market",
+        "Supermarkets",
+        "Drugstores"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
-      "item": "Thai Coconut Oil Products",
+      "item": "Thai coconut oil products",
       "city": "Bangkok",
-      "category": "Beauty and Health",
+      "category": "Beauty and health",
       "where_to_buy": [
-        "Chatuchak Weekend Market"
+        "Bath and Bloom at CentralWorld, Rama I Road",
+        "Chatuchak Weekend Market",
+        "Supermarkets",
+        "Drugstores"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "item": "Organic herbal medicinal products (roll-on pain relief, cough pills, mosquito repellents)",
@@ -3072,17 +3615,20 @@
       "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
     },
     {
-      "item": "Handmade Bags",
+      "item": "Handmade bags",
       "city": "Bangkok",
       "category": "Keepsakes",
       "where_to_buy": [
         "NaRaYa Siam Paragon",
-        "Siam Paragon Shopping Mall"
+        "Siam Paragon Shopping Mall",
+        "Chatuchak Weekend Market",
+        "MBK Center",
+        "Asiatique"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "item": "Thai Silk",
@@ -3111,17 +3657,18 @@
       "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
     },
     {
-      "item": "Benjarong Porcelain",
+      "item": "Benjarong porcelain",
       "city": "Bangkok",
       "category": "Keepsakes",
       "where_to_buy": [
         "Chatuchak Weekend Market",
-        "Siam Paragon Mall"
+        "Siam Paragon Shopping Mall",
+        "Asiatique"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "item": "Handicrafts (cushion covers, baskets, wooden décor, bamboo mats)",
@@ -3137,29 +3684,33 @@
       "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
     },
     {
-      "item": "Silver Jewellery",
+      "item": "Silver jewellery",
       "city": "Bangkok",
       "category": "Keepsakes",
       "where_to_buy": [
         "Chatuchak Weekend Market",
-        "Khao San Road"
+        "Khao San Road",
+        "MBK Center",
+        "Asiatique"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
-      "item": "Mother of Pearl Spoons",
+      "item": "Mother-of-pearl spoons",
       "city": "Bangkok",
       "category": "Keepsakes",
       "where_to_buy": [
-        "Chatuchak Weekend Market"
+        "Chatuchak Weekend Market",
+        "Siam Paragon Shopping Mall",
+        "Asiatique"
       ],
-      "_source_file": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
-      "_source_date": "2024-12-03",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Thailand/All Inclusive Guide for Bangkok and Pattaya.docx"
+      "_replaced_from": "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx"
     },
     {
       "item": "Packaged curry pastes",
@@ -3683,11 +4234,13 @@
       "city": "Bangkok",
       "category": "Food",
       "where_to_buy": [
-        "Supermarkets"
+        "Thai supermarkets",
+        "Chatuchak Weekend Market"
       ],
-      "_source_file": "Thailand/Arpita Thailand.pdf",
-      "_source_date": null,
-      "_source_format": "old"
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Thailand/Arpita Thailand.pdf"
     },
     {
       "item": "Exotic flavored potato chips and durian chips",
@@ -3790,6 +4343,169 @@
       "_source_file": "Thailand/Eating Out Guide_ Bangkok_New.pdf",
       "_source_date": null,
       "_source_format": "old"
+    },
+    {
+      "item": "Fruit snacks and dried tropical fruits",
+      "city": "Bangkok",
+      "category": "Food",
+      "where_to_buy": [
+        "Thai supermarkets",
+        "Chatuchak Weekend Market",
+        "Big C",
+        "Central Food Hall"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Thai spices",
+      "city": "Bangkok",
+      "category": "Food",
+      "where_to_buy": [
+        "Thai supermarkets",
+        "Chatuchak Weekend Market",
+        "Or Tor Kor Market"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Crispy seaweed, flavoured potato chips and durian chips",
+      "city": "Bangkok",
+      "category": "Food",
+      "where_to_buy": [
+        "Thai supermarkets",
+        "Chatuchak Weekend Market"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Bakery goodies, including Portuguese desserts, mooncakes, pies, mochi and dorayaki",
+      "city": "Bangkok",
+      "category": "Food",
+      "where_to_buy": [
+        "Siam Paragon Shopping Centre",
+        "A Bakery and Thai Food",
+        "Konnichipan",
+        "The Mandarin Oriental Shop",
+        "Paul",
+        "Veganerie Soul",
+        "Amantee Bakery"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Thai alcohol, including SangSom, Mekhong, Hong Thong, LaoKhao and Sang Thip",
+      "city": "Bangkok",
+      "category": "Consumables",
+      "where_to_buy": [
+        "Thai supermarkets"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Herbal products, including pain-relief roll-ons, cough pills and mosquito repellents",
+      "city": "Bangkok",
+      "category": "Beauty and health",
+      "where_to_buy": [
+        "Chatuchak Weekend Market",
+        "Supermarkets",
+        "Drugstores"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Thai silk products, including scarves, ties, cushions, handbags and clothing",
+      "city": "Bangkok",
+      "category": "Textiles",
+      "where_to_buy": [
+        "Jim Thompson House",
+        "China World Fabric Outlet, Chinatown",
+        "Old Siam Trading Company",
+        "Chatuchak Weekend Market",
+        "MBK Center"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Thai antiques, including old maps, gems and paintings",
+      "city": "Bangkok",
+      "category": "Keepsakes",
+      "where_to_buy": [
+        "Chatuchak Weekend Market",
+        "Khao San Road",
+        "Asiatique"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Handicrafts, including cushion covers, baskets, wooden décor and bamboo mats",
+      "city": "Bangkok",
+      "category": "Keepsakes",
+      "where_to_buy": [
+        "Chatuchak Weekend Market",
+        "Khao San Road",
+        "MBK Center",
+        "Asiatique"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Miniature tuk-tuks",
+      "city": "Bangkok",
+      "category": "Keepsakes",
+      "where_to_buy": [
+        "Chatuchak Weekend Market",
+        "Khao San Road",
+        "MBK Center",
+        "Asiatique"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Packaged Thai curry pastes and Tom Yum mixes",
+      "city": "Bangkok",
+      "category": "Food",
+      "where_to_buy": [
+        "Blue Elephant",
+        "Or Tor Kor Market",
+        "Chatuchak Market",
+        "Big C",
+        "Central Food Hall"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "General souvenirs",
+      "city": "Bangkok",
+      "category": "General",
+      "where_to_buy": [
+        "Terminal 21",
+        "MBK Centre"
+      ],
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "emergency_contacts": [
@@ -4321,6 +5037,30 @@
       "_legacy_shard": "Bangkok",
       "_source_format": "old",
       "_source_date": "2026-03-01"
+    },
+    {
+      "city": "Bangkok",
+      "mode": "BTS/MRT",
+      "description": "Skytrain and metro networks recommended for city transport.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "city": "Bangkok",
+      "mode": "Local river ferry",
+      "description": "Scenic transport along and across the Chao Phraya River between riverside attractions such as Wat Pho and Wat Arun.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "city": "Bangkok",
+      "mode": "Chao Phraya Tourist Boat",
+      "description": "Sightseeing transport along the Chao Phraya River.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "health_tips": [
@@ -4491,6 +5231,15 @@
       "_legacy_shard": "Bangkok",
       "_source_format": "old",
       "_source_date": "2026-03-01"
+    },
+    {
+      "cities": [
+        "Bangkok"
+      ],
+      "tip": "D-CHAIN Drugstore Piya Place: 8:00 AM – 9:30 PM Mon–Fri; 9:00 AM – 9:00 PM Sat–Sun; +66 83 226 2888.",
+      "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "route_guides": [
@@ -4586,12 +5335,13 @@
     "Thailand/All Inclusive Guide for Pattaya and Bangkok.docx",
     "Thailand/Divya_All Inclusive Guide_Thailand.docx",
     "Thailand/Arpita Thailand.pdf",
-    "Thailand/Eating Out Guide_ Bangkok_New.pdf"
+    "Thailand/Eating Out Guide_ Bangkok_New.pdf",
+    "Thailand/Shravan_All Inclusive Guide.docx"
   ],
   "currency": "THB",
   "_currency_source": {
-    "_source_file": "Thailand/Divya_All Inclusive Guide_Thailand.docx",
-    "_source_date": "2025-12-08",
+    "_source_file": "Thailand/Shravan_All Inclusive Guide.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }

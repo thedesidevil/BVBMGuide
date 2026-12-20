@@ -64,30 +64,31 @@
     {
       "name": "Ravana Falls",
       "city": "Ella",
-      "description": "Multi-tiered waterfall cascading beside the main road",
+      "description": "Multi-tiered waterfall beside the main road.",
       "hours": "Open all day",
       "entry_fee": "Free",
-      "tips": [
-        "Flow is usually moderate in March"
-      ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Ravana Cave",
       "city": "Ella",
-      "description": "Cave linked in legend to Ravana's underground network in the Ramayana era",
-      "hours": "8:00 AM – 4:30 PM",
-      "entry_fee": "Approx. LKR 500 per person",
-      "tips": [
-        "Requires a short climb up steps"
-      ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "description": "Sightseeing stop in the Ella region.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
+    },
+    {
+      "name": "Nine Arch Bridge viewpoint",
+      "city": "Ella",
+      "description": "Viewpoint overlooking a stone railway viaduct in green surroundings, popular for photography and watching trains cross.",
+      "hours": "Open 24 hours",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "hotels": [],
@@ -110,6 +111,19 @@
       "_source_date": "2026-02-14",
       "_source_format": "new",
       "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx"
+    },
+    {
+      "cities": [
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Ella",
+        "Mirissa"
+      ],
+      "tip": "Carry motion-sickness remedies for winding hill roads and boat excursions.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "route_guides": [],
@@ -127,16 +141,24 @@
       "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
       "_source_date": "2026-02-14",
       "_source_format": "new"
+    },
+    {
+      "city": "Ella",
+      "tip": "Ravana Falls usually has moderate flow in March.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "source_files": [
     "Srilanka/Mr. Gagandeep_All Inclusive Guide_Srilanka.docx",
-    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
+    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-    "_source_date": "2026-02-14",
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }

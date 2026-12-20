@@ -1665,6 +1665,24 @@
     },
     "Chulliyode": {
       "status": "pending"
+    },
+    "Habarana": {
+      "status": "pending"
+    },
+    "Sigiriya": {
+      "status": "pending"
+    },
+    "Hakgala": {
+      "status": "pending"
+    },
+    "Divurumpola": {
+      "status": "pending"
+    },
+    "Dambulla": {
+      "status": "pending"
+    },
+    "Tissamaharama": {
+      "status": "pending"
     }
   },
   "_processed_files": {
@@ -5319,6 +5337,53 @@
         "Nenmeni"
       ],
       "processed_at": "2026-11-27T01:02:26.883020+00:00"
+    },
+    "Srilanka/Anup- All Inclusive Guide-1.docx": {
+      "text_hash": "9fefa12070eaa680b99bec8d61c6d23045f664cc",
+      "order_date": "2026-12-20",
+      "fmt": "new",
+      "folder": "Srilanka",
+      "covered_cities": [
+        "Colombo",
+        "Sigiriya",
+        "Habarana",
+        "Dambulla",
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Hakgala",
+        "Divurumpola",
+        "Ella",
+        "Yala",
+        "Tissamaharama",
+        "Mirissa",
+        "Galle"
+      ],
+      "processed_at": "2026-12-20T08:27:28.787421+00:00"
+    },
+    "Thailand/Shravan_All Inclusive Guide.docx": {
+      "text_hash": "e68b8e5c2019a71caaf8111fb63f90a6118894ee",
+      "order_date": "2026-12-20",
+      "fmt": "new",
+      "folder": "Thailand",
+      "covered_cities": [
+        "Bangkok",
+        "Phuket",
+        "Patong",
+        "Kata",
+        "Karon",
+        "Kamala",
+        "Lang Suan",
+        "Pratunam",
+        "Chinatown",
+        "Phuket Old Town",
+        "Phi Phi Islands",
+        "Khai Island",
+        "Phi Phi Don",
+        "Maya Bay",
+        "Pileh Lagoon"
+      ],
+      "processed_at": "2026-12-20T08:27:28.878963+00:00"
     }
   },
   "_folder_coverage": {
@@ -5333,7 +5398,18 @@
       "Ayutthaya",
       "Ao Nang",
       "Patong",
-      "Phi Phi Islands"
+      "Phi Phi Islands",
+      "Kata",
+      "Karon",
+      "Kamala",
+      "Lang Suan",
+      "Pratunam",
+      "Chinatown",
+      "Phuket Old Town",
+      "Khai Island",
+      "Phi Phi Don",
+      "Maya Bay",
+      "Pileh Lagoon"
     ],
     "Singapore and Malaysia": [
       "Langkawi",
@@ -5588,7 +5664,13 @@
       "Ambalangoda",
       "Matale",
       "Bentota",
-      "Minneriya"
+      "Minneriya",
+      "Sigiriya",
+      "Habarana",
+      "Dambulla",
+      "Hakgala",
+      "Divurumpola",
+      "Tissamaharama"
     ],
     "France": [
       "Paris",
@@ -6283,5 +6365,7 @@
       "Paro",
       "Gangtey"
     ]
-  }
+  },
+  "version": "1.2",
+  "built_at": "2026-12-20T13:54:02.700859"
 }

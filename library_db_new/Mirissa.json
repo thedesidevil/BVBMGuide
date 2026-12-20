@@ -1,5 +1,153 @@
 {
-  "restaurants": [],
+  "restaurants": [
+    {
+      "name": "ANA Western & Indian",
+      "city": "Mirissa",
+      "cuisine_type": [
+        "Indian",
+        "Western",
+        "Seafood"
+      ],
+      "price_range": "LKR 1,000–5,000 per person, approx.",
+      "hours": "11:00 AM – 11:00 PM",
+      "ambience": "Relaxed beachfront dining",
+      "highlights": [
+        "Seaside setting"
+      ],
+      "must_try_dishes": [
+        "Fresh seafood platters",
+        "Grilled prawns",
+        "Tuna preparations",
+        "Butter naan",
+        "Poke bowls"
+      ],
+      "best_for": [
+        "groups"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Quinta",
+      "city": "Mirissa",
+      "cuisine_type": [
+        "International",
+        "Cafe"
+      ],
+      "price_range": "LKR 3,000–8,000 per person, approx.",
+      "hours": "12:00 PM – 9:00 PM",
+      "ambience": "Relaxed and casual",
+      "must_try_dishes": [
+        "Seafood dishes",
+        "Pasta",
+        "Salads",
+        "Cafe specials"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "notes": "Check the current menu for daily specials.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Bunga Bunga Beach Mirissa",
+      "city": "Mirissa",
+      "cuisine_type": [
+        "Seafood",
+        "Sri Lankan"
+      ],
+      "price_range": "LKR 2,000–3,000 per person, approx.",
+      "hours": "7:00 AM – 10:00 PM",
+      "ambience": "Laid-back beachside dining",
+      "must_try_dishes": [
+        "Fresh seafood",
+        "Grilled fish",
+        "Prawns",
+        "Sri Lankan curry preparations"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Coco canopy restaurant mirissa",
+      "city": "Mirissa",
+      "cuisine_type": [
+        "International",
+        "Sri Lankan"
+      ],
+      "price_range": "LKR 2,000–3,000 per person, approx.",
+      "hours": "8:30 AM – 9:30 PM",
+      "ambience": "Casual",
+      "must_try_dishes": [
+        "Seafood specials",
+        "Grilled fish",
+        "Pasta",
+        "Sri Lankan curries"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Lava Mirissa",
+      "city": "Mirissa",
+      "cuisine_type": [
+        "Seafood"
+      ],
+      "price_range": "LKR 3,000–8,000 per person",
+      "hours": "8:00 AM – 12:00 AM",
+      "ambience": "Relaxed",
+      "must_try_dishes": [
+        "Fresh fish",
+        "Prawns",
+        "Calamari",
+        "Seafood platters"
+      ],
+      "vegetarian_friendly": true,
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Taboo Lounge Mirissa",
+      "city": "Mirissa",
+      "price_range": "LKR 2,000–7,000 per person, approx.",
+      "hours": "8:00 AM – 11:00 PM",
+      "ambience": "Relaxed lounge",
+      "highlights": [
+        "Cocktails"
+      ],
+      "must_try_dishes": [
+        "Grilled mains",
+        "Seafood",
+        "Lounge specials"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "attractions": [
     {
       "name": "Whale watching at Mirissa Harbour",
@@ -27,6 +175,17 @@
       "_legacy_shard": "Mirissa",
       "_source_format": "old",
       "_source_date": null
+    },
+    {
+      "name": "Whale-watching excursion from Mirissa Harbour",
+      "city": "Mirissa",
+      "description": "Boat excursion to look for whales.",
+      "tips": [
+        "Sightings depend on sea conditions and are not guaranteed."
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "hotels": [],
@@ -34,7 +193,26 @@
   "phrases": [],
   "safety_tips": [],
   "souvenirs": [],
-  "emergency_contacts": [],
+  "emergency_contacts": [
+    {
+      "city": "Mirissa",
+      "service": "Tarindu Pharmacy",
+      "number": "+94 74 160 6199",
+      "notes": "9:00 AM – 10:00 PM Mon · 9:00 AM – 7:00 PM Tue–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "city": "Mirissa",
+      "service": "IMC MED Hospitals - International Medical Center",
+      "number": "+94 74 243 0000",
+      "notes": "Mirissa Junction, Galle Road, Mirissa 81740. 24 hours Mon–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "connectivity_tips": [
     {
       "cities": [
@@ -52,8 +230,42 @@
     }
   ],
   "transport_options": [],
-  "health_tips": [],
-  "route_guides": [],
+  "health_tips": [
+    {
+      "cities": [
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Ella",
+        "Mirissa"
+      ],
+      "tip": "Carry motion-sickness remedies for winding hill roads and boat excursions.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
+  "route_guides": [
+    {
+      "city": "Mirissa",
+      "from": "Mirissa",
+      "to": "Colombo",
+      "stops": [
+        {
+          "name": "Galle Face Green",
+          "suggested_stop": "Walk along the oceanfront promenade."
+        },
+        {
+          "name": "One Galle Face Mall",
+          "suggested_stop": "Browse shops and cafés."
+        }
+      ],
+      "total_time": "2 hrs 40 mins",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    }
+  ],
   "season_notes": [
     {
       "city": "Mirissa",
@@ -72,12 +284,13 @@
   ],
   "source_files": [
     "Srilanka/All Inclusive Guide- Sri Lanka.docx",
-    "Srilanka/All Inclusive Guide- Sri Lanka(1).docx"
+    "Srilanka/All Inclusive Guide- Sri Lanka(1).docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx",
-    "_source_date": "2024-12-20",
-    "_source_format": "old"
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
+    "_source_format": "new"
   }
 }

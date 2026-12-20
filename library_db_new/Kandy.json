@@ -49,11 +49,11 @@
       "cuisine_type": [
         "Sri Lankan"
       ],
-      "hours": "7am-11pm",
-      "ambience": "Old world charm",
+      "price_range": "LKR 4,000–6,000 per person",
+      "hours": "7:00 AM – 11:00 PM",
+      "ambience": "Lively",
       "highlights": [
-        "Great cocktails",
-        "Good place to catch a drink",
+        "Cocktails",
         "Live performances"
       ],
       "must_try_dishes": [
@@ -61,31 +61,48 @@
         "Chicken curry",
         "Prawn curry"
       ],
-      "_source_file": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx",
-      "_source_date": "2024-12-20",
-      "_source_format": "old",
-      "_replaced_from": "Srilanka/All Inclusive Guide- Sri Lanka.docx"
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx"
     },
     {
       "name": "The Empire Cafe",
       "city": "Kandy",
-      "price_range": "Approx. LKR 1,000–2,000 per person",
-      "hours": "8:00 AM – 8:30 PM",
-      "ambience": "Colonial café vibe overlooking the lively streets near the temple",
+      "cuisine_type": [
+        "Sri Lankan",
+        "Western",
+        "Cafe"
+      ],
+      "price_range": "LKR 1,000–2,000 per person, approx.",
+      "hours": "9:00 AM – 8:30 PM",
+      "ambience": "Relaxed heritage setting",
+      "area": "Near Temple of the Sacred Tooth Relic",
       "nearby_landmarks": [
         "Temple of the Sacred Tooth Relic, Kandy"
       ],
       "highlights": [
-        "Casual and relaxed lunch in the heart of town"
+        "Heritage building",
+        "Verandah seating",
+        "Colonial-style interiors"
+      ],
+      "must_try_dishes": [
+        "Kottu roti",
+        "Rice and curry",
+        "Fresh salads",
+        "Homemade ice cream"
       ],
       "vegetarian_friendly": true,
       "meal_slots": [
         "lunch"
       ],
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/SS_All Inclusive Guide_Sri Lanka(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Vito Wood Fired Pizza",
@@ -93,43 +110,58 @@
       "cuisine_type": [
         "Italian"
       ],
-      "hours": "12-09:30pm",
+      "hours": "12:00 PM – 9:30 PM",
+      "area": "Near Kandy Lake",
+      "nearby_landmarks": [
+        "Kandy Lake, Kandy",
+        "Temple of the Sacred Tooth Relic, Kandy"
+      ],
       "highlights": [
-        "Outdoor seating"
+        "Thin-crust wood-fired pizzas",
+        "Upper-floor dining with views"
       ],
       "must_try_dishes": [
-        "Pizzas",
-        "Pastas"
+        "Margherita pizza",
+        "Quattro Formaggi",
+        "Seafood pizza",
+        "Pesto pasta"
       ],
-      "_source_file": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx",
-      "_source_date": "2024-12-20",
-      "_source_format": "old",
-      "_replaced_from": "Srilanka/All Inclusive Guide- Sri Lanka.docx"
+      "meal_slots": [
+        "lunch"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx"
     },
     {
       "name": "Indian Summer Restaurant",
       "city": "Kandy",
       "cuisine_type": [
-        "Indian"
+        "Indian",
+        "Indo-Chinese"
       ],
-      "price_range": "LKR 800 to 1,500 per person",
+      "price_range": "LKR 800–1,500 per person, approx.",
       "hours": "11:00 AM – 11:00 PM",
-      "ambience": "Modern, vibrant décor with a cozy atmosphere",
-      "highlights": [
-        "Centrally located near Kandy's city center",
-        "Diverse menu catering to various dietary preferences"
+      "area": "Near Temple of the Sacred Tooth Relic",
+      "nearby_landmarks": [
+        "Temple of the Sacred Tooth Relic, Kandy"
       ],
       "must_try_dishes": [
-        "Indian curries",
-        "Rotis",
-        "Rice"
+        "Chicken biryani",
+        "Butter chicken",
+        "Fresh naan",
+        "Paneer preparations"
       ],
+      "vegetarian_friendly": true,
       "meal_slots": [
         "lunch"
       ],
-      "_source_file": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
-      "_source_date": "2025-10-15",
-      "_source_format": "new"
+      "notes": "Vegetarian and non-vegetarian choices.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new",
+      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
     },
     {
       "name": "Indian Summer Restaurant Kandy",
@@ -161,6 +193,28 @@
       "_legacy_shard": "Kandy",
       "_source_format": "old",
       "_source_date": null
+    },
+    {
+      "name": "W.I.G.U.E",
+      "city": "Kandy",
+      "cuisine_type": [
+        "Western"
+      ],
+      "price_range": "LKR 1,000–2,000 per person, approx.",
+      "hours": "11:00 AM – 3:00 PM, 5:00 PM – 10:00 PM",
+      "ambience": "Casual",
+      "must_try_dishes": [
+        "Pasta",
+        "Grilled mains",
+        "Burgers",
+        "Western-style specials"
+      ],
+      "meal_slots": [
+        "dinner"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "attractions": [
@@ -200,25 +254,26 @@
     {
       "name": "Kandy Lake",
       "city": "Kandy",
-      "description": "Peaceful walk around the lake next to the Temple of the Sacred Tooth Relic",
-      "hours": "24 hours",
-      "entry_fee": "Free",
-      "_source_file": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
-      "_source_date": "2025-10-15",
+      "description": "Lakeside setting for a leisurely walk.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/All Inclusive Guide- Sri Lanka(1).docx"
+      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
     },
     {
       "name": "Temple of the Sacred Tooth Relic",
       "city": "Kandy",
-      "description": "Sri Lanka's most revered Buddhist shrine, a golden-roofed temple beside Kandy Lake; the relic is housed in a golden casket and not directly visible, with pooja ceremonies",
+      "description": "Revered Buddhist shrine beside Kandy Lake; the relic is housed in a golden casket and is not directly visible.",
       "hours": "5:30 AM – 8:00 PM",
-      "entry_fee": "Approx. LKR 2,000 per person (foreign visitors)",
+      "entry_fee": "Approx. LKR 2,500 per person (Indian visitors)",
       "dress_code": "Cover shoulders and knees; remove footwear",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "tips": [
+        "Visitors may observe pooja ceremonies."
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "name": "Kandyan Cultural Centre",
@@ -278,6 +333,22 @@
       "_legacy_shard": "Kandy",
       "_source_format": "old",
       "_source_date": null
+    },
+    {
+      "name": "Local market and town centre",
+      "city": "Kandy",
+      "description": "Shopping area for handicrafts, souvenirs and traditional Sri Lankan products.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "name": "Traditional Kandyan cultural performance",
+      "city": "Kandy",
+      "description": "Traditional cultural performance.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "hotels": [
@@ -445,6 +516,29 @@
       "_source_date": "2025-12-13",
       "_source_format": "new",
       "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+    },
+    {
+      "item": "Ceylon Tea",
+      "city": "Kandy",
+      "category": "Tea",
+      "where_to_buy": [
+        "Tea Museum"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "item": "Sarongs, batik and handloom fabrics",
+      "city": "Kandy",
+      "category": "Textiles",
+      "where_to_buy": [
+        "Selyn Handloom Centre",
+        "Jayamali Batiks Studio in Kandy market"
+      ],
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "emergency_contacts": [
@@ -454,6 +548,24 @@
       "notes": "3 min drive from Radisson Hotel Kandy",
       "_source_file": "Srilanka/SS_All Inclusive Guide_Sri Lanka(1).docx",
       "_source_date": "2025-12-13",
+      "_source_format": "new"
+    },
+    {
+      "city": "Kandy",
+      "service": "Mali Pharmacy",
+      "number": "+94 75 889 7089",
+      "notes": "Halloluwa. 7:30 AM – 8:30 PM Mon–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
+    },
+    {
+      "city": "Kandy",
+      "service": "Asiri Hospital Kandy",
+      "number": "+94814528800",
+      "notes": "907 Peradeniya Rd, Kandy 20000. Open 24 hours Mon–Sun.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new"
     }
   ],
@@ -612,6 +724,19 @@
       "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
       "_source_date": "2026-02-14",
       "_source_format": "new"
+    },
+    {
+      "cities": [
+        "Kandy",
+        "Ramboda",
+        "Nuwara Eliya",
+        "Ella",
+        "Mirissa"
+      ],
+      "tip": "Carry motion-sickness remedies for winding hill roads and boat excursions.",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
+      "_source_format": "new"
     }
   ],
   "route_guides": [
@@ -621,21 +746,27 @@
       "to": "Nuwara Eliya",
       "stops": [
         {
-          "name": "Ramboda Falls",
-          "minutes": 113,
-          "suggested_stop": "View one of Sri Lanka's tallest waterfalls"
+          "name": "Sri Bhakta Hanuman Temple",
+          "minutes": 80,
+          "suggested_stop": "Visit the Ramayana-associated temple amid tea estates."
         },
         {
-          "name": "Sri Bhakta Hanuman Temple",
+          "name": "Ramboda",
+          "suggested_stop": "Lunch stop."
+        },
+        {
+          "name": "Ramboda Falls",
           "minutes": 30,
-          "suggested_stop": "Optional stop to see the giant Hanuman statue"
+          "suggested_stop": "View the waterfall during daylight."
+        },
+        {
+          "name": "Nuwara Eliya"
         }
       ],
-      "total_time": "Approx. 2.5–3 hours without stops",
-      "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-      "_source_date": "2026-02-14",
+      "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+      "_source_date": "2026-12-20",
       "_source_format": "new",
-      "_replaced_from": "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx"
+      "_replaced_from": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
     },
     {
       "city": "Kandy",
@@ -670,12 +801,13 @@
     "Srilanka/SS_All Inclusive Guide_Sri Lanka.docx",
     "Srilanka/Mr. Shishir_ Sri Lanka_ All Inclusive Guide(1).docx",
     "Srilanka/SS_All Inclusive Guide_Sri Lanka(1).docx",
-    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx"
+    "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
+    "Srilanka/Anup- All Inclusive Guide-1.docx"
   ],
   "currency": "LKR",
   "_currency_source": {
-    "_source_file": "Srilanka/Mr. Gagandeep_All Inclusive Guide.docx",
-    "_source_date": "2026-02-14",
+    "_source_file": "Srilanka/Anup- All Inclusive Guide-1.docx",
+    "_source_date": "2026-12-20",
     "_source_format": "new"
   }
 }
